@@ -11,8 +11,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/mehmoodkhan07"><img src="https://img.shields.io/github/followers/mehmoodkhan07?style=for-the-badge&color=a29bfe&labelColor=0D1117&label=FOLLOWERS" alt="Followers"/></a>
-<a href="https://github.com/mehmoodkhan07"><img src="https://img.shields.io/github/stars/mehmoodkhan07?style=for-the-badge&color=ffd32a&labelColor=0D1117&label=STARS" alt="Stars"/></a>
+
 <img src="https://img.shields.io/badge/Role-Software%20Engineer-00D9FF?style=for-the-badge&labelColor=0D1117&logo=visualstudiocode&logoColor=white" alt="Software Engineer"/>
 <img src="https://img.shields.io/badge/Focus-Next.js%20%7C%20Node.js%20%7C%20Chatbots-38BDF8?style=for-the-badge&labelColor=0D1117" alt="Core Focus"/>
 <img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-00C853?style=for-the-badge&labelColor=0D1117" alt="Open for Opportunities"/>
