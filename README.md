@@ -328,6 +328,24 @@ Based in Karachi (PKT),<br/>experienced in remote work.
 
 </div>
 
+<div align="center">
+
+### 🎬 Meet Me in 30 Seconds
+
+</div>
+
+
+
+https://github.com/user-attachments/assets/3a611ef0-c7dc-4e94-bdc9-60ea99096ea3
+
+
+
+<div align="center">
+
+<a href="https://mehmoodkhann.vercel.app"><img src="https://img.shields.io/badge/🚀 Check Out My Projects-mehmoodkhann.vercel.app-0284c7?style=for-the-badge&labelColor=0D1117" alt="Check out my projects"/></a>
+
+</div>
+
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
 
 ## 💼 Solutions & Services
@@ -357,7 +375,7 @@ Based in Karachi (PKT),<br/>experienced in remote work.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mehmoodkhan07&theme=tokyonight&background=0D1117&border=7fdbff&stroke=7fdbff&ring=a29bfe&fire=ffd32a&currStreakLabel=7fdbff&sideLabels=C9D1D9&dates=C9D1D9&hide_border=false" alt="GitHub Streak" width="60%"/>
+<img src="https://streak-stats.demolab.com/?user=mehmoodkhan07&theme=tokyonight&background=0D1117&border=7fdbff&stroke=7fdbff&ring=a29bfe&fire=ffd32a&currStreakLabel=7fdbff&sideLabels=C9D1D9&dates=C9D1D9&hide_border=false" alt="GitHub Streak" width="60%"/>
 
 </div>
 
