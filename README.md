@@ -335,7 +335,9 @@ Based in Karachi (PKT),<br/>experienced in remote work.
 </div>
 
 
-https://github.com/user-attachments/assets/cf7e2115-8490-490a-b41c-a121530df9ed
+
+https://github.com/user-attachments/assets/d03e37a7-4751-4451-8ff9-3cc94dd98c39
+
 
 
 <div align="center">
